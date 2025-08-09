@@ -1,6 +1,8 @@
 package com.akeel.viewbindingconcept
 
 import android.content.Intent
+import android.content.res.ColorStateList
+import android.graphics.Color
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -33,6 +35,7 @@ class MainActivity : AppCompatActivity() {
 
             }else{
 
+                binding.checkBox.backgroundTintList = ColorStateList.valueOf(Color.RED)
 
                 Toast.makeText(this,"Please Accept T&C",Toast.LENGTH_SHORT).show()
             }
